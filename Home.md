@@ -4,6 +4,7 @@ Process to upload 1 or more files and have them stored in the server.  Need iden
 
 Details:
 	1. 1 file per upload page 
+
 	2. Types of files supported - images  various extensions - PNG, JPEG, TIFF, BMP and GIF.
 	3. PNG is the format to be stored converted files
 	4. Thumbnail (200*200), Medium size (600 *600), Large (1200* 1200)
